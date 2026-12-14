@@ -1,4 +1,4 @@
-﻿<#
+<#
 .SYNOPSIS
     Turns one release artifact into updates.json.
 .EXAMPLE
@@ -16,9 +16,17 @@ $ErrorActionPreference = 'Stop'
 if (-not (Test-Path -LiteralPath $Package)) { throw "package not found: $Package" }
 $file = Get-Item -LiteralPath $Package
 $hash = (Get-FileHash -LiteralPath $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+# The package carries this stamp compiled into LumeShell.exe (UTC hour). The
+# manifest must use the same value, otherwise a rebuild looks 'already current'.
+$build = $file.LastWriteTime.ToUniversalTime().ToString('yyyyMMddHH')
+$runtime = 'native-win32'
+$channel = 'native-verification'
 $url  = "https://github.com/$Owner/$Repo/releases/download/v$Version/" + $file.Name
 $doc = [ordered]@{
     version     = $Version
+    build       = [int64]$build
+    runtime     = $runtime
+    channel     = $channel
     downloadUrl = $url
     sha256      = $hash
     size        = [int64]$file.Length

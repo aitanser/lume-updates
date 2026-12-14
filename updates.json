@@ -1,8 +1,11 @@
 {
-  "version": "1.1.7-lume.1",
-  "downloadUrl": "https://github.com/aitanser/lume-updates/releases/download/v1.1.7-lume.1/Lume-1.1.7-lume.1-portable.zip",
-  "sha256": "1c0a5e9096679d12bdfedbbddc7889e54dd90a90450f971b96d6c7862f1a2326",
-  "size": 133829974,
-  "notes": "修复：设置页按键/浅色模式/组件/音乐（协议键校验）、任务栏载荷哈希、dock 命令白名单、桌面图标默认开启、界面版本号。新增：视频壁纸播放器随包、场景渲染诊断。",
-  "published": "2026-12-15T01:21:46+08:00"
+    "version":  "1.1.7-lume.1",
+    "build":  2026121417,
+    "runtime":  "native-win32",
+    "channel":  "native-verification",
+    "downloadUrl":  "https://github.com/aitanser/lume-updates/releases/download/v1.1.7-lume.1/Lume-1.1.7-lume.1-portable.zip",
+    "sha256":  "284662ddc34a2ebc0dee75c94cd00c32e682ac2ea5e27a4a7f9e3312ea1bc0b1",
+    "size":  133849114,
+    "notes":  "修复：设置页按键与主题、桌面组件与音乐、任务栏载荷哈希、dock 命令白名单、图标默认开启、mpv 随包、更新检查支持 build 号。",
+    "published":  "2026-12-15T01:52:17+08:00"
 }
