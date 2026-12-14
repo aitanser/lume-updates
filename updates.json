@@ -1,8 +1,8 @@
 {
   "version": "1.1.7-lume.1",
   "downloadUrl": "https://github.com/aitanser/lume-updates/releases/download/v1.1.7-lume.1/Lume-1.1.7-lume.1-portable.zip",
-  "sha256": "a12188d66d92f86f400b27e9a15e9690f57aa689b363e1d66baa172509b2929c",
-  "size": 103050712,
-  "notes": "首批优化版：新建文件、电源按钮、启动台分类、剪贴板详情与截图、本地账户、第三方壁纸源、冲突检测、商店开关、版本号单一来源。",
-  "published": "2026-12-14T18:52:26+08:00"
+  "sha256": "cc4b83c0b89f5158afa1930dd7082f1b081d5cda5afe43b29e77bae0dfcb566d",
+  "size": 103389804,
+  "notes": "首批优化版：新建文件、电源按钮、启动台分类、剪贴板详情与截图、本地账户、第三方壁纸源、冲突检测（提示/忽略/关闭）、商店开关、版本号单一来源、场景渲染诊断。",
+  "published": "2026-12-14T19:39:19+08:00"
 }
